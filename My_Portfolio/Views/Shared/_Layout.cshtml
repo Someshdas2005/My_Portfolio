@@ -1,0 +1,65 @@
+﻿<html>
+<head>
+    <title>@ViewBag.Title - Somesh Portfolio</title>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <script src="~/Scripts/jquery-3.6.0.min.js"></script>
+    <script src="~/Scripts/bootstrap.js"></script>
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <script src="~/Scripts/Javascriptproject.js"></script>
+    <script src="~/Scripts/newFile.js"></script>
+
+ </head>
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container">
+            <a class="navbar-brand" href="/">Somesh Portfolio</a>
+            <ul class="nav navbar-nav">
+                <li>@Html.ActionLink("Home", "Index", "Home")</li>
+                <li>@Html.ActionLink("Skills", "Skills", "Home")</li>
+                <li>@Html.ActionLink("Projects", "Projects", "Home")</li>
+                <li>@Html.ActionLink("Contact", "Contact", "Home")</li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+       <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-about">
+            <h3>Somesh Portfolio</h3>
+            <p>Crafting solutions with C#, .NET MVC, and SQL Server. 
+               Passionate about building modern web applications.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li>@Html.ActionLink("Home", "Index", "Home")</li>
+                <li>@Html.ActionLink("Skills", "Skills", "Home")</li>
+                <li>@Html.ActionLink("Projects", "Projects", "Home")</li>
+                <li>@Html.ActionLink("Contact", "Contact", "Home")</li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow Me</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; @DateTime.Now.Year Somesh Das | All Rights Reserved</p>
+    </div>
+</footer>
+
+    </div>
+
+     
+</body>
+</html>
